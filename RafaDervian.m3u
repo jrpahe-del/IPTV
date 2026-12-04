@@ -1839,8 +1839,8 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/oggi.m3u8
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/litlepony.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/babytv.png" group-title="Kids", Baby Kids HD
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/babytv.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/babyclouds.png" group-title="Kids", Baby Cloud HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/babycloud.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/TinyPop.png" group-title="Kids", Tiny PoP HD
+https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/cocomelon.png" group-title="Kids", Coco Melon
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/cocomelon.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/nick.png" group-title="Kids", Nickelodeon
