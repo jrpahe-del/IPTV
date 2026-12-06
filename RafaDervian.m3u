@@ -1050,7 +1050,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h68/wedotv_amor.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/mncent/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dfc.png" group-title="LifeStyle", DensFood Channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dfc.png" group-title="LifeStyle", Dens Food Channel
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h221/index.m3u8
@@ -1081,23 +1081,11 @@ https://dsgtq5sngxkde.cloudfront.net/tvnmovies/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
 https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/330-aW5zZXJ0LWNoLXNjdGUzNQ/live.mpd?signature=MzM1NmY5NzkyZDc3MGI5YmNkNmIzZmYwZmM4OWVhYjc=&time=77777777777&device_id=oTUsDpAKOAeq_K-iY9vGfhiqWorUVlGQ4rLTsogqNAVNXXz3Qw
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dunialain.png" group-title="LifeStyle",Dunia Lain
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
-https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/230-Ymlvc2tvcC1pbmRvbmVzaWEtc2N0ZTM1/bioskop-indonesia/live.mpd
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/EatNGo.png" group-title="LifeStyle",Eat N Go (V+)
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
 https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/208-ZWF0bmdvLXNjdGUzNQ/eat-go/live.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/BioskopIndonesia.png" group-title="LifeStyle",Bioskop Indonesia
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
-https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/230-Ymlvc2tvcC1pbmRvbmVzaWEtc2N0ZTM1/bioskop-indonesia/live.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rockent.png" group-title="LifeStyle",Rock Entertainment
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -1108,6 +1096,11 @@ https://dsgtq5sngxkde.cloudfront.net/rockent/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 https://op-flashcon-digdayahd-1.dens.tv/h/h312/index.m3u8?app_type=web&userid=lite&chname=TV5MONDE_ASIE
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/TravelXP.png" group-title="LifeStyle",Travel XP
+https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/MedTV.png" group-title="LifeStyle",Med TV
+https://med-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-medtv-1-restreaming/bitok/eyJzdGlkIjoiZTZhY2YwZDYtZjI3NS00ZDBiLWFlZWMtZjg2NGQ1ODYwM2E4IiwibWt0IjoidWsiLCJjaCI6IjEiLCJwdGYiOjV9/hls/main.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/hgtv.png" group-title="LifeStyle", HGTV
 https://i.mjh.nz/.r/sky-hgtv.m3u8
@@ -1825,7 +1818,7 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/boomerang.m3u8
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tomjery.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/larva.png" group-title="Kids", Larva Kids HD
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/larva.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/anggry.png" group-title="Kids", Anggry Birds HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/anggry.png" group-title="Kids", Angry Birds HD
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/anggry.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/masha.png" group-title="Kids", Masha And the Bear
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/masha.m3u8
@@ -1841,7 +1834,7 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/litlepony.m3u8
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/babytv.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/TinyPop.png" group-title="Kids", Tiny PoP HD
 https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/cocomelon.png" group-title="Kids", Coco Melon
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/cocomelon.png" group-title="Kids", CocoMelon
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/cocomelon.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/nick.png" group-title="Kids", Nickelodeon
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/nickelo.m3u8
@@ -2280,11 +2273,11 @@ http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
 #EXTINF:-1 group-title="China TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/CHC动作电影.png",CHC动作电影
 http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
-#EXTINF:-1 group-title="China TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/陕西卫视.png",陕西卫视
+#EXTINF:-1 group-title="China TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/陕西卫视.png",陕西卫视 1
 http://38.75.136.137:98/gslb/dsdqpub/snwshd.m3u8?auth=testpub
-#EXTINF:-1 group-title="China TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/陕西卫视.png",陕西卫视
+#EXTINF:-1 group-title="China TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/陕西卫视.png",陕西卫视 2
 http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
-#EXTINF:-1 group-title="China TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/陕西卫视.png",陕西卫视
+#EXTINF:-1 group-title="China TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/陕西卫视.png",陕西卫视 3
 http://36.32.174.67:60080/newlive/live/hls/44/live.m3u8
 #EXTINF:-1 group-title="China TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/厦门卫视.png",厦门卫视
 http://38.75.136.137:98/gslb/dsdqpub/xmws.m3u8?auth=testpub
@@ -3443,6 +3436,36 @@ https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a44
 #============EUROPEA=================#
 
 
+#EXTINF:0 group-title="Sports HD" tvg-id="3047" tvg-logo="http://epg.one/img/3047.png" tvg-rec="0",beIN Sports 1 HD QA
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar1.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3874" tvg-logo="http://epg.one/img/3874.png" tvg-rec="3",beIN Sports 2 HD QA
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar2.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3048" tvg-logo="http://epg.one/img/3048.png" tvg-rec="0",beIN Sports 3 HD QA
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar3.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3049" tvg-logo="http://epg.one/img/3049.png" tvg-rec="0",beIN Sports 4 HD QA
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar4.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3050" tvg-logo="http://epg.one/img/3050.png" tvg-rec="0",beIN Sports 5 HD QA
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar5.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3051" tvg-logo="http://epg.one/img/3051.png" tvg-rec="0",beIN Sports 6 HD QA
+http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/6127/index.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3052" tvg-logo="http://epg.one/img/3052.png" tvg-rec="0",beIN Sports 7 HD QA
+http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/6128/index.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3047" tvg-logo="http://epg.one/img/3047.png" tvg-rec="0",beIN Sports 1 HD TR 
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beInfr1.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3874" tvg-logo="http://epg.one/img/3874.png" tvg-rec="3",beIN Sports 2 HD TR
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beInfr2.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="3048" tvg-logo="http://epg.one/img/3048.png" tvg-rec="0",beIN Sports 3 HD TR
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beInfr3.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="7840" tvg-logo="http://epg.one/img2/3737.png" tvg-rec="3",Prima Sport 1 HD RO
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/primasports1.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="7840" tvg-logo="http://epg.one/img2/3737.png" tvg-rec="3",Prima Sport 2 HD RO
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/primasports2.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="7840" tvg-logo="http://epg.one/img2/3737.png" tvg-rec="3",Prima Sport 3 HD RO
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/primasports3.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="7840" tvg-logo="http://epg.one/img2/3737.png" tvg-rec="3",Prima Sport 4 HD RO
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/primasports4.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="7840" tvg-logo="http://epg.one/img2/3737.png" tvg-rec="3",Prima Sport 5 HD RO
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/primasports5.m3u8
 #EXTINF:0 group-title="Sports HD" tvg-logo="http://epg.one/img/3129.png" tvg-rec="3",Canal+ Sport 1 HD PL
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/canalplus.m3u8
 #EXTINF:0 group-title="Sports HD" tvg-logo="http://epg.one/img/3129.png" tvg-rec="3",Canal+ Sport 2 HD PL
@@ -3637,30 +3660,20 @@ http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/31598/index.m3u8
 http://88b9da48.kazmazpaz.ru/iptv/Q9HCQVD66DX86T/19062/index.m3u8
 #EXTINF:0 group-title="Sports HD" tvg-id="2618" tvg-logo="http://epg.one/img2/2618.png" tvg-rec="0",beIN Sports Haber HD TR
 http://88b9da48.kazmazpaz.ru/iptv/33RWU7D7E7Z2VG/2499/index.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3047" tvg-logo="http://epg.one/img/3047.png" tvg-rec="0",beIN Sports 1 HD QA
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar1.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3874" tvg-logo="http://epg.one/img/3874.png" tvg-rec="3",beIN Sports 2 HD QA
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar2.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3048" tvg-logo="http://epg.one/img/3048.png" tvg-rec="0",beIN Sports 3 HD QA
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar3.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3049" tvg-logo="http://epg.one/img/3049.png" tvg-rec="0",beIN Sports 4 HD QA
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar4.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3050" tvg-logo="http://epg.one/img/3050.png" tvg-rec="0",beIN Sports 5 HD QA
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar5.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3051" tvg-logo="http://epg.one/img/3051.png" tvg-rec="0",beIN Sports 6 HD QA
-http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/6127/index.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3052" tvg-logo="http://epg.one/img/3052.png" tvg-rec="0",beIN Sports 7 HD QA
-http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/6128/index.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3047" tvg-logo="http://epg.one/img/3047.png" tvg-rec="0",beIN Sports 1 HD TR 
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beInfr1.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3874" tvg-logo="http://epg.one/img/3874.png" tvg-rec="3",beIN Sports 2 HD TR
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beInfr2.m3u8
-#EXTINF:0 group-title="Sports HD" tvg-id="3048" tvg-logo="http://epg.one/img/3048.png" tvg-rec="0",beIN Sports 3 HD TR
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beInfr3.m3u8
 #EXTINF:-1 tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-640,q:75/https://dj7fdt04hl8tv.cloudfront.net/acm/media/product/bein/bein_sports-app-logo-v2.png" group-title="Sports HD",BeiN Extra
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-640,q:75/https://dj7fdt04hl8tv.cloudfront.net/acm/media/product/bein/bein_sports-app-logo-v2.png" group-title="Sports HD",BeiN Extra 2 
 https://aegis-cloudfront-1.tubi.video/651ee7d3-e75b-4748-be86-422d43ff24b6/playlist.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="4550" tvg-logo="http://epg.one/img/4550.png" tvg-rec="0",Polsat Sport Premium 1 HD PL
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/PolsatSport.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="4551" tvg-logo="http://epg.one/img/4551.png" tvg-rec="0",Polsat Sport Premium 2 HD PL
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/PolsatSport2.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="4552" tvg-logo="http://epg.one/img/4552.png" tvg-rec="0",Polsat Sport Extra 3 HD PL
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/PolsatSport3.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="4553" tvg-logo="http://epg.one/img/4553.png" tvg-rec="0",Polsat Sport Extra 4 HD PL
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/PolsatSport4.m3u8
+#EXTINF:0 group-title="Sports HD" tvg-id="4557" tvg-logo="http://epg.one/img/4557.png" tvg-rec="0",Polsat Sport Fight HD PL
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/PolsatSportFight.m3u8
 
 #EXTINF:0 group-title="USA TV" tvg-id="2057" tvg-logo="http://epg.one/img/2057.png" tvg-rec="3",Food Network HD US
 http://88b9da48.kazmazpaz.ru/iptv/H9QPUTMHUAMY5Y/1107/index.m3u8
