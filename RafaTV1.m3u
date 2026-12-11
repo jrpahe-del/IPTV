@@ -99,9 +99,11 @@ https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
 
 #EXTINF:-1 tvg-id="RCTI" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/rcti.png" group-title="Indonesia",RCTI
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://rplus.inisemar.my.id/rcti.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=1
+https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
 
 #EXTINF:-1 tvg-id="SCTV" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/sctv.png" group-title="Indonesia",SCTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -235,13 +237,14 @@ https://dsgtq5sngxkde.cloudfront.net/jaktv/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0
 http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 
-#EXTINF:-1 tvg-id="Rocket" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Rocketv.png" group-title="Indonesia",Rocket TV
-https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
-
 #EXTINF:-1 tvg-id="Jowo Ch"tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/jowotv.png" group-title="Indonesia",Channel Jowo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8?app_type=web&userid=lite&chname=Channel_Jowo
+
+#EXTINF:-1tvg-id="Dhoho" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/dhoho.png" group-title="Indonesia",Dhoho TV
+#EXTVLCOPT:http-user-agent=DRM Player/2.5.6 (Linux; Android 14; 24040RN64Y) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36 ExoPlayerLib/1.10.0-alpha01
+https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Hanacaraka" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/hanacaraka.png" group-title="Indonesia",HanacarakaTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -479,9 +482,6 @@ https://stream.carubantv.id/hls/0/stream.m3u8
 https://5bf7b725107e5.streamlock.net/davika/davika/chunklist_w997967539.m3u8
 #EXTINF:-1 tvg-id="DhammaTV.id" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dhamma.png" group-title="LOCAL TV",Dhamma TV
 https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8
-#EXTINF:-1tvg-id="Dhoho Channel"tvg-logo="https://raw.githubusercontent.com/jrpahe-del/logo/refs/heads/main/dhoho2.png" group-title="LOCAL TV",Dhoho TV
-#EXTVLCOPT:http-user-agent=DRM Player/2.5.6 (Linux; Android 14; 24040RN64Y) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36 ExoPlayerLib/1.10.0-alpha01
-https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DMTVMalang.id@SD" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dmtv.png" group-title="LOCAL TV",DM TV Malang
 https://e.siar.us/live/dmtv.m3u8
 #EXTINF:-1 tvg-id="DutaTV.id" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dutatv.png" group-title="LOCAL TV",Duta TV
@@ -532,6 +532,8 @@ https://re1.siar.us/madutv/hd720/playlist.m3u8
 https://stream.matrixtv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="MQTV.id" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mqtv.png" group-title="LOCAL TV",MQTV
 https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+#EXTINF:-1 tvg-id="Rocket" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/oxygen.png" group-title="LOCAL TV",Oxygen TV
+https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
 #EXTINF:-1 tvg-id="PONTV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/pontv.png" group-title="LOCAL TV",PonTV
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="PJTV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/pjtv5.png" group-title="LOCAL TV",PJTV
@@ -3511,46 +3513,48 @@ https://live.fptplay53.net/epzsd1/hue_hls.smil/chunklist_b2500000.m3u8
 #==============AUSTRALIA==================#
 
 
-#EXTINF:-1 group-title="AUSTRALIA TV" tvg-id="ABC Australia" tvg-url="mmm" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/abcau.png" ,ABC News
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/abcau.png" ,ABC News
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=83b7c942bf0c4a2d80a299426da2d764:5b1dd642b5a6317e00335eda59dfb07e
 https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/7e1cd32d1ec24845bf7bf3d9c60704e6/index.mpd
-#EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="AUSTRALIA TV",Trace Sport Stars (Australia) (1080p)
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/TraceSportStars.png",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://ctvplus-web-media.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/2023/03/27192714/C31-logo.png", C31 Melbourne
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/C31Melbourne.png", C31 Melbourne
 https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
-#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJgA4_n7qGd3anx5oT3ogwCOQdsCA7AmPSt4_8ofq3XV3nIW9UWGD4RfY&s=10",Channel 44
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/Channel44.png",Channel 44
 https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8
-#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://ausbiz.com.au/assets/logo.png",Ausbiz TV
-https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8
 #EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/bloombeng.png",Bloomberg TV Australia
 https://bloomberg.com/media-manifest/streams/aus.m3u8
-#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://cdn.shopify.com/s/files/1/0788/6992/2098/files/TVSN_LOGO_480x480.png?v=1709261839",TVSN Channel
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/TVSNChannel.png",TVSN Channel
 https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8
-#EXTINF:-1 tvg-logo="https://imageresizer.static9.net.au/FAvbwG4AstAvoVQfcmUI1PgACC0=/1920x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F04%2F685330%2Fcroppedlogo-5.png" group-title="AUSTRALIA TV",Mystery & Paranormal-Geo
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/MysteryParanormal.png",Mystery & Paranormal-Geo
 https://csm-e-nineext2au-eb.bln1.yospace.com/csm/extlive/nnaprd01,prod-fast-channels-mystery-and-paranormal-nsa.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/history.png" group-title="AUSTRALIA TV",History-Geo
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/history.png",History-Geo
 https://csm-e-nineext2au-eb.bln1.yospace.com/csm/extlive/nnaprd01,prod-fast-channels-history2-nsa.m3u8
-#EXTINF:- tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6c/Marriage-at-first-sight-logo-300x140.png/revision/latest?cb=20180809074751" group-title="AUSTRALIA TV",Married At First Sight-Geo
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/MarriedFirst.png",Married At First Sight-Geo
 https://csm-e-nineext2au-eb.bln1.yospace.com/csm/extlive/nnaprd01,prod-fast-channels-mfs-nsa.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xaNdnPn5W3BwSQs7llqODbYZ0X6.png" group-title="AUSTRALIA TV",Seinfeld 24x7
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/Seinfeld.png",Seinfeld 24x7
 https://fast-channels-prod.akamaized.net/out/v1/879ab979a42c4b03a4f49981c87bc271/live.m3u8
-#EXTINF:-1 tvg-logo="https://smarttechfoundation.org/wp-content/uploads/2015/10/60-minutes-logo.png" group-title="AUSTRALIA TV",60 Minutes Australia 24x7
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/60Minutes.png",60 Minutes Australia 24x7
 https://fast-channels-prod.akamaized.net/out/v1/426fe60b8c1e4b0f921da72848bf55df/live.m3u8
-#EXTINF:-1 tvg-logo="https://imageresizer.static9.net.au/GoQkLiOf6XGh_b2IPFtLImdvRkA=/1920x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F03%2F577797%2F9crime_logo.png" group-title="AUSTRALIA TV",9 Crime
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/9Crime.png",9 Crime
 https://fast-channels-prod.akamaized.net/out/v1/d8f5fb60797e4c78abc7041864095111/live.m3u8
-#EXTINF:-1 tvg-logo="https://ic.c4assets.com/bips/7876782/1C57F3B6-38EC-49da-8761-f692f9bca0eb.png?imformat=chrome" group-title="AUSTRALIA TV",Married at First Sight UK alt
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/MarriedFirst2.png",Married at First Sight UK alt
 https://fast-channels-prod.akamaized.net/out/v1/2dce4756bb3d4ce5a9ef88aaa7fb4ca6/live.m3u8
-#EXTINF:-1 tvg-logo="https://ic.c4assets.com/bips/21222197/71C11E99-30C3-4140-af43-bd28a2f6d3fb.png?imformat=chrome" group-title="AUSTRALIA TV",Dance Moms 24x7
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/DanceMoms.png",Dance Moms 24x7
 https://fast-channels-prod.akamaized.net/out/v1/71be5ebc96d84b7b828daa2a5aa5338a/live.m3u8
-#EXTINF:-1 tvg-logo="https://www.pedestrian.tv/wp-content/uploads/2021/02/18/new-lead.jpg?quality=50" group-title="AUSTRALIA TV",Pedestrian Music TV
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/PedestrianMusic.png",Pedestrian Music TV
 https://fast-channels-prod.akamaized.net/out/v1/c81c18d56f3840c29f10ffed5e1f1cb9/live.m3u8
-#EXTINF:-1 tvg-logo="https://image.pbs.org/contentchannels/tW7RCAz-show-white-logo-lDtqm4S.png" group-title="AUSTRALIA TV",The Block 24x7
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/TheBlock.png",The Block 24x7
 https://fast-channels-prod.akamaized.net/out/v1/cabdd7a838404b0ca662dab4d5724960/live.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kB0RBAP_rj3EXjTPiW-vVkZRcaFtA02755rb5-C-Uyog=s900-c-k-c0x00ffffff-no-rj" group-title="AUSTRALIA TV",LMN 
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/LMN.png",LMN 
 https://fast-channels-prod.akamaized.net/out/v1/c4f1b78a1ff04dd4a54e5616ed44c93b/live.m3u8
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/Inwonder.png",Inwonder HD
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-inwonderhd-fetchtvau/playlist.m3u8
+#EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/Intruoble.png",Intruoble
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-introuble-fetchtvau/playlist.m3u8
 #EXTINF:-1 group-title="AUSTRALIA TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/abctv.png",ABC TV Adelaide
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
 https://c.mjh.nz/abc-sa.m3u8
