@@ -730,9 +730,8 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cmtyd9kpfe/
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/fubosp.png" group-title="Indo Sports",Fubo Sports HD
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/fubosp.m3u8
-
-#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/fubosp.png" group-title="Indo Sports",Fubo Sports 2 HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/fubosp2.m3u8
+#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/UEFAChampions.png" group-title="Indo Sports",UEFA Champions League
+https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
 
 #EXTINF:-1 group-title="Indo Sports" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/daznring.png",DAZN Ringside
 https://jmp2.uk/plu-649b6898f2ec0000081a9460.m3u8
