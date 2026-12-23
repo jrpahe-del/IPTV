@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U {IPTV PRIBADI GUNAKAN DENGAN BIJAK. SEMUA PLAYLIST DARI PENCARIAN GOOGLE & SFILE.MOBI}
 #EXTINF:-1 group-title="VIP SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/beinsp.png",Bein Sport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1042,19 +1042,14 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/kp7qfx2t
 
 
 #EXTINF:-1 group-title="Indo Sports" tvg-id="" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/champions.png",UCL Champions 1
-#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux; Android 15) Media3/1.6.0
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/champion1.m3u8
 #EXTINF:-1 group-title="Indo Sports" tvg-id="" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/champions.png",UCL Champions 2
-#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux; Android 15) Media3/1.6.0
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/champion2.m3u8
 #EXTINF:-1 group-title="Indo Sports" tvg-id="" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/champions.png",UCL Champions 3
-#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux; Android 15) Media3/1.6.0
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/champion3.m3u8
 #EXTINF:-1 group-title="Indo Sports" tvg-id="" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/champions.png",UCL Champions 4
-#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux; Android 15) Media3/1.6.0
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/champion4.m3u8
 #EXTINF:-1 group-title="Indo Sports" tvg-id="" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/champions.png",UCL Champion 5
-#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux; Android 15) Media3/1.6.0
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/champion5.m3u8
 
 
@@ -1933,8 +1928,6 @@ https://mic.siar.us/mic/live/mic.m3u8
 https://5bf7b725107e5.streamlock.net/bahanaradio/bahanaradio/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/OhMuang.png" group-title="Music", Thailand Music
 https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/VietnamMusic.png" group-title="Music",Vietnam Music 
-https://freem3u.xyz/api/live/play.m3u8?vid=185
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/CCTV-Storm.png" group-title="Music",CCTV-Storm Music
 http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/CCTV15.png" group-title="Music",CCTV 15
@@ -1945,6 +1938,8 @@ https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkpop&
 https://d3kmrn2mstrnk5.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/57f79b7c-3aac-40e3-a424-779160572f92/0.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/k909.png" group-title="Music",MBC K-909
 https://newidco-newkid-1-eu.plex.wurl.tv/3000.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Atomic.png" group-title="Music",Atomic Academy TV (480p)
+https://atomic.streamnet.ro/academia.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/9XM.png" group-title="Music",9XM
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/9xm.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ZoomIn.png" group-title="Music",Zoom (India) (720p)
@@ -3065,36 +3060,6 @@ https://lbs-us1.suprememastertv.com/720p.m3u8
 #============VIETNAM=================#
 
 
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giải Trí 
-https://freem3u.xyz/api/live/play.m3u8?vid=180
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/MPNlpzb.png",ON Phim Việt 
-https://vpsttt.vietanhtv.top/tv360/tv360.php?id=175
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/765Y3jw.png",ON Movies 
-https://freem3u.xyz/api/live/play.m3u8?vid=181
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/87JEXEQ.png",ON E Channel 
-https://freem3u.xyz/api/live/play.m3u8?vid=182
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/nqwVkmM.png",ON O2TV
-https://freem3u.xyz/api/live/play.m3u8?vid=136
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/YFmPo7l.png",ON BiBi
-https://freem3u.xyz/api/live/play.m3u8?vid=178
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/jp57P0v.png",ON Info TV
-https://freem3u.xyz/api/live/play.m3u8?vid=189
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/6f9ngwY.png",ON Cine
-https://freem3u.xyz/api/live/play.m3u8?vid=176
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/6LQ0Z1O.png",ON Style TV
-https://freem3u.xyz/api/live/play.m3u8?vid=184
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/45BXPY3.png",ON Music 
-https://freem3u.xyz/api/live/play.m3u8?vid=185
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/hHYzxmS.png",ON Trending TV
-https://freem3u.xyz/api/live/play.m3u8?vid=186
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/n7QICK7.png",ON Vie DRAMAS
-https://freem3u.xyz/api/live/play.m3u8?vid=177
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/R82M53x.png",ON VFamily
-https://freem3u.xyz/api/live/play.m3u8?vid=187
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/3XEFbua.png", ON Kids
-https://freem3u.xyz/api/live/play.m3u8?vid=179
-#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/2xT5HFx.png",ON Life
-https://freem3u.xyz/api/live/play.m3u8?vid=188
 #EXTINF:-1 group-title="VIETNAM" tvg-logo="https://static.wikia.nocookie.net/logos/images/b/b7/TH%C4%90T1_logo_31-07-2023.png/revision/latest/scale-to-width-down/2488?cb=20260105144448&path-prefix=vi", Dong Thap TV
 https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
 #EXTINF:-1 group-title="VIETNAM" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9f/BGTV_Bac_Giang.png/revision/latest?cb=20201008153201",BGTV HD Bắc Giang
@@ -3254,6 +3219,36 @@ https://streaming.thainguyentv.vn/hls/livestream.m3u8
 https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv525&q=sd&pkg=pkg12.hni
 #EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/qPZeGPa.png",TH Tuyên Quang
 https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist.m3u8
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giải Trí 
+https://freem3u.xyz/api/live/play.m3u8?vid=180
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/MPNlpzb.png",ON Phim Việt 
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=175
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/765Y3jw.png",ON Movies 
+https://freem3u.xyz/api/live/play.m3u8?vid=181
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/87JEXEQ.png",ON E Channel 
+https://freem3u.xyz/api/live/play.m3u8?vid=182
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/nqwVkmM.png",ON O2TV
+https://freem3u.xyz/api/live/play.m3u8?vid=136
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/YFmPo7l.png",ON BiBi
+https://freem3u.xyz/api/live/play.m3u8?vid=178
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/jp57P0v.png",ON Info TV
+https://freem3u.xyz/api/live/play.m3u8?vid=189
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/6f9ngwY.png",ON Cine
+https://freem3u.xyz/api/live/play.m3u8?vid=176
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/6LQ0Z1O.png",ON Style TV
+https://freem3u.xyz/api/live/play.m3u8?vid=184
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/45BXPY3.png",ON Music 
+https://freem3u.xyz/api/live/play.m3u8?vid=185
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/hHYzxmS.png",ON Trending TV
+https://freem3u.xyz/api/live/play.m3u8?vid=186
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/n7QICK7.png",ON Vie DRAMAS
+https://freem3u.xyz/api/live/play.m3u8?vid=177
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/R82M53x.png",ON VFamily
+https://freem3u.xyz/api/live/play.m3u8?vid=187
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/3XEFbua.png", ON Kids
+https://freem3u.xyz/api/live/play.m3u8?vid=179
+#EXTINF:-1 group-title="VIETNAM" tvg-logo="https://i.imgur.com/2xT5HFx.png",ON Life
+https://freem3u.xyz/api/live/play.m3u8?vid=188
 
 
 #==============AUSTRALIA==================#
