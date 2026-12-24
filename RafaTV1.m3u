@@ -1,4 +1,4 @@
-#EXTM3U {IPTV PRIBADI GUNAKAN DENGAN BIJAK. SEMUA PLAYLIST DARI PENCARIAN GOOGLE & SFILE.MOBI}
+#EXTM3U {IPTV PRIBADI GUNAKAN DENGAN BIJAK. SEMUA PLAYLIST DARI PENCARIAN GOOGLE & SFILE.MOBI} https://www.apsattv.com/streams.html} Gunakan IPTV OTT Navigator.apk
 #EXTINF:-1 group-title="VIP SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/beinsp.png",Bein Sport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
